@@ -1,0 +1,15 @@
+{
+  "name": "ganda-monorepo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @ganda/cli dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "play": "pnpm --filter @ganda/cli start",
+    "compile-sprites": "tsx scripts/compile-sprites.ts"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,10 @@
+[
+  { "id": "apple",        "name": "苹果",     "type": "food",   "effect": { "hunger": 30 },                "price": 10 },
+  { "id": "steak",        "name": "牛排",     "type": "food",   "effect": { "hunger": 60 },                "price": 25 },
+  { "id": "cake",         "name": "蛋糕",     "type": "food",   "effect": { "hunger": 20, "mood": 30 },    "price": 30 },
+  { "id": "soap",         "name": "肥皂",     "type": "care",   "effect": { "hygiene": 50 },               "price": 15 },
+  { "id": "toy_ball",     "name": "玩具球",   "type": "care",   "effect": { "mood": 40 },                  "price": 20 },
+  { "id": "potion",       "name": "治疗药水", "type": "battle", "effect": { "heal_hp": 50 },               "price": 35 },
+  { "id": "super_potion", "name": "高级药水", "type": "battle", "effect": { "heal_hp": 100 },              "price": 70 },
+  { "id": "energy_drink", "name": "能量饮料", "type": "care",   "effect": { "energy": 60 },                "price": 25 }
+]

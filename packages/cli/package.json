@@ -1,0 +1,27 @@
+{
+  "name": "@ganda/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "ganda": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/index.tsx",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@ganda/core": "workspace:*",
+    "@ganda/renderer": "workspace:*",
+    "@ganda/tui": "workspace:*",
+    "ink": "^5.1.0",
+    "react": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/react": "^18.3.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0"
+  }
+}
